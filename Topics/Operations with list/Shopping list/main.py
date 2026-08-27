@@ -1,0 +1,1 @@
+# remove a product and add another one; do not create a variable, it has already been created

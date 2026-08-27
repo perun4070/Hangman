@@ -1,0 +1,21 @@
+type: edu
+custom_name: Keep trying
+files:
+  - name: hangman/hangman.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    visible: true
+    learner_created: false
+  - name: test/tests.py
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/69/stages/376/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 25 Aug 2026 19:16:50 UTC"
+record: -1

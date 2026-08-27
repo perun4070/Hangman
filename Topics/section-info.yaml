@@ -1,0 +1,36 @@
+content:
+  - Multi-line programs
+  - Basic data types
+  - Variables
+  - Integer arithmetic
+  - Taking user's input
+  - Program with numbers
+  - Conversion to boolean
+  - Comparisons
+  - If statement
+  - Else statement
+  - Invoking functions
+  - List
+  - Indexes
+  - For loop
+  - Elif statement
+  - Type casting
+  - "Function, arguments and parameters"
+  - Functional decomposition
+  - While loop
+  - Importing modules
+  - Identity testing
+  - Float special values
+  - Math functions
+  - Random module
+  - Quotes and multi-line strings
+  - Search in a string
+  - Splitting strings and joining lists
+  - String formatting
+  - Escape sequences
+  - Sep and end arguments of print
+  - The string module
+  - Algorithms in Python
+  - Operations with list
+  - Tuple
+  - Set
